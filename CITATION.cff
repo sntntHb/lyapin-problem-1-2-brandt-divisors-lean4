@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Resolution of Lyapin's Notebook Problem 1.2(1): Divisors of Finite Brandt Semigroups"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/lyapin-problem-1-2-brandt-divisors-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"
