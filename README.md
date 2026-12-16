@@ -1,5 +1,7 @@
 # Resolution of Lyapin's Notebook Problem 1.2(1): Divisors of Finite Brandt Semigroups
 
+[![Verify Lean 4](https://github.com/sntntHb/lyapin-problem-1-2-brandt-divisors-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/lyapin-problem-1-2-brandt-divisors-lean4/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25264827.svg)](https://doi.org/10.5281/zenodo.25264827)
+
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only%20(zero%20external)-brightgreen)](#verification)
 [![unsolved-science PR #4918](https://img.shields.io/badge/unsolved--science-PR%20%234918-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4918)
